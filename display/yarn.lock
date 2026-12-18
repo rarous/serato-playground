@@ -658,7 +658,7 @@ __metadata:
   resolution: "@rarous/serato-mapping@workspace:."
   dependencies:
     "@libs/xml": "jsr:8.0.0"
-    "@thi.ng/atom": "npm:5.3.68"
+    "@thi.ng/atom": "npm:5.3.72"
     immutable: "npm:5.1.9"
     lit: "npm:3.3.3"
     vite: "npm:8.1.5"
@@ -796,54 +796,54 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@thi.ng/api@npm:^8.12.27":
-  version: 8.12.27
-  resolution: "@thi.ng/api@npm:8.12.27"
-  checksum: 10c0/5fc6861fba31b440600145bdc7eb5608aa5e7244876b4e358c37464c2de9cabc66934b2579f24fd8ff9d625b8aef698a4976e942eedd6d72f6a4a1cbf999e676
+"@thi.ng/api@npm:^8.12.29":
+  version: 8.12.29
+  resolution: "@thi.ng/api@npm:8.12.29"
+  checksum: 10c0/8fe86b4e0301ac2fc6a121132c641b95a104e8ba16cbfd00645e51a317b38ced891fa2ba087f291805ef4fc675fc6b3c9e6519fe80fe0ae063235917bea958ee
   languageName: node
   linkType: hard
 
-"@thi.ng/atom@npm:5.3.68":
-  version: 5.3.68
-  resolution: "@thi.ng/atom@npm:5.3.68"
+"@thi.ng/atom@npm:5.3.72":
+  version: 5.3.72
+  resolution: "@thi.ng/atom@npm:5.3.72"
   dependencies:
-    "@thi.ng/api": "npm:^8.12.27"
-    "@thi.ng/equiv": "npm:^2.1.116"
-    "@thi.ng/errors": "npm:^2.6.16"
-    "@thi.ng/paths": "npm:^5.2.46"
-  checksum: 10c0/1be87c2973a02989c4876c0063881641a2d3de25d703383874b7eec7636179f68dc68006e70a78143f38108ca5aaf0d87528f1736cee346157c8c76470abae52
+    "@thi.ng/api": "npm:^8.12.29"
+    "@thi.ng/equiv": "npm:^2.1.118"
+    "@thi.ng/errors": "npm:^2.6.19"
+    "@thi.ng/paths": "npm:^5.2.51"
+  checksum: 10c0/233e989ab53720e7a4f595e1aaac72acd595db714202ae0d31eadb189d0ec07e342b8d967b55ef66de1e0808b537ddd8810f6ba8fbd82ecc1fec149e82f1de4f
   languageName: node
   linkType: hard
 
-"@thi.ng/checks@npm:^3.10.1":
-  version: 3.10.1
-  resolution: "@thi.ng/checks@npm:3.10.1"
-  checksum: 10c0/86e9b4292122fa7497192398ba77ae940f3875ddad531105e5729ec2f385b410825e79853f51a39de6b9f2cdbe49d7f3425a9731c5e4e8d58799176d5efde0e8
+"@thi.ng/checks@npm:^3.11.3":
+  version: 3.11.3
+  resolution: "@thi.ng/checks@npm:3.11.3"
+  checksum: 10c0/c6a4fc7b290662f308d54e19e33e475f0d7dcd25ca59de94c4bb4b6c3fb2fa289caa18ae7b359cbd05a21da49cedec77287fccf53efb449045c5e975e2f5010e
   languageName: node
   linkType: hard
 
-"@thi.ng/equiv@npm:^2.1.116":
-  version: 2.1.116
-  resolution: "@thi.ng/equiv@npm:2.1.116"
-  checksum: 10c0/9763637e1e69f3d624fa7ec9445f56ab233df0cf6bc2a047866c2bb13d32e704b8654330a6c2bbe0fa4aa2246c9a2dda636dc6d169f0ecd8aeb89b96823fab8f
+"@thi.ng/equiv@npm:^2.1.118":
+  version: 2.1.118
+  resolution: "@thi.ng/equiv@npm:2.1.118"
+  checksum: 10c0/a6f0a766218ab578403cd8b5634298eab87ac1ffdd07f4105a0a41900f00cc7dee6cc5ef6281c747847fb9c22ccc8334f0770714377e02292668e91c4d7ee8f3
   languageName: node
   linkType: hard
 
-"@thi.ng/errors@npm:^2.6.16":
-  version: 2.6.16
-  resolution: "@thi.ng/errors@npm:2.6.16"
-  checksum: 10c0/91c79c35ea3165b0b0d6bc8918ecc65ff597cd78f30dc29c4d51a2bcf9820093102fa61e0a5acbc83eec5c062bb1e5a1da8c8825bb5c6448771520498ed00afe
+"@thi.ng/errors@npm:^2.6.19":
+  version: 2.6.19
+  resolution: "@thi.ng/errors@npm:2.6.19"
+  checksum: 10c0/bd239b06369241b05d2100d80f14a483b87dcc73c988d977b68b5d76d98d6f42ec8c2b89504dd12347343fc36e52e950877a9bbb59244a989a58b8ef168edc6c
   languageName: node
   linkType: hard
 
-"@thi.ng/paths@npm:^5.2.46":
-  version: 5.2.46
-  resolution: "@thi.ng/paths@npm:5.2.46"
+"@thi.ng/paths@npm:^5.2.51":
+  version: 5.2.51
+  resolution: "@thi.ng/paths@npm:5.2.51"
   dependencies:
-    "@thi.ng/api": "npm:^8.12.27"
-    "@thi.ng/checks": "npm:^3.10.1"
-    "@thi.ng/errors": "npm:^2.6.16"
-  checksum: 10c0/c23fca79dbc323e52940d450a938544ea0929c54f412ca65139e353f0c5c02164456014189a0bad8e8d11c30742462056138787e151dc7b173efadb834adde3e
+    "@thi.ng/api": "npm:^8.12.29"
+    "@thi.ng/checks": "npm:^3.11.3"
+    "@thi.ng/errors": "npm:^2.6.19"
+  checksum: 10c0/47ee73a52ac73414af256f81836eb285f6f8d2c78f7bf5bb7fa3820d16241c466db672d0508b292f6015ba9029e3753692f2f7046ccf616dd015c709282fc7ae
   languageName: node
   linkType: hard
 
